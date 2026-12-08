@@ -38,3 +38,17 @@ class Main{
         System.out.println(c); // f
     }
 }
+
+5.USING IF-ELSE TO CHECK THE INTEGER IS 0 OR NOT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt(); // a=0
+        if (a==0)
+        System.out.println("Equal");
+        else
+        System.out.println("Not Equal");
+    
+    }
+}
