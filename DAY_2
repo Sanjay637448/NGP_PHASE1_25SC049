@@ -52,3 +52,18 @@ class Main{
     
     }
 }
+
+6.GREATEST OF TWO NUMBERS
+ import java.util.*;
+ class Main{
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int a = sc.nextInt(); //a=84
+         int b = sc.nextInt(); //b=56
+         if (a>b)
+         System.out.printf("%d is greater than %d",a,b);
+         else
+         System.out.printf("%d is less than %d",a,b);
+         sc.close();
+     }
+ }
