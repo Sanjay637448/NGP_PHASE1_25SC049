@@ -6,7 +6,7 @@ class Main{
     }
 }
 
-2. BY USER INPUTS (INT)
+2. GET INTEGER INPUT FROM USER AND DISPLAY IT
 import java.util.Scanner; // or import java.util.*;
 class Main{
     public static void main(String[] args){
@@ -16,7 +16,7 @@ class Main{
     }
 }
 
-3.BY USER INPUTS (FLOAT)
+3.GET FLOAT INPUT FROM USER AND PRINT IT
 import java.util.Scanner; // or import java.util.*;
 class Main{
     public static void main(String[] args){
@@ -29,7 +29,7 @@ class Main{
     }
 }
 
-4.BY USER INPUTS (CHARACTER)
+4.GET CHARCTER INPUT FROM USER AND DISPLAY IT
 import java.util.*;
 class Main{
     public static void main(String[] args){
