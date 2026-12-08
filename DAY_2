@@ -1,7 +1,16 @@
-1.BY ESCAPE SEQUENCE
+1. BY ESCAPE SEQUENCE
 class Main{
     public static void main(String[] args){
         System.out.println("NGP \"CS\" Batch");
         System.out.println("Sanjay");
+    }
+}
+2. BY USING USER INPUTS
+import java.util.Scanner; // or import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        System.out.println(a%10);
     }
 }
