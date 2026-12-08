@@ -121,4 +121,44 @@ class Main{
      }
  }
 
-10.
+10. CHECK WHETHER THE YEAR IS LEAP YEAR OR NOT
+ import java.util.*;
+ class Main{
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int year = sc.nextInt(); 
+         if (((year%400)==0) || ((year%4)==0) && ((year%100)!=0))
+                System.out.println(year+" is a Leap Year.");
+        else
+            System.out.println(year+" is not a Leap Year.");
+         
+         sc.close();
+     }
+ }
+
+11. ELECTRICITY CALCULATOR
+  import java.util.*;
+ class Main{
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int eb = sc.nextInt();
+         int r1=10,r2=15,r3=20,r4=25,bill;
+         if (eb<=100 && eb>0){
+            bill=eb*r1;
+         }
+         else if (eb<=200 && eb>100){
+            int ext=eb-100;
+            bill=(100*r1)+(ext*r2);
+            }
+        else if (eb<=300 && eb>200){
+            int ext=eb-200;
+            bill=(100*r1)+(100*r2)+(ext*r3);
+        }
+        else{
+            int ext=eb-300;
+            bill=(100*r1)+(100*r2)+(100*r3)+(ext*r4);
+        }
+        System.out.println("Final Bill Amount: "+bill);
+         sc.close();
+     }
+ }
