@@ -5,7 +5,8 @@ class Main{
         System.out.println("Sanjay");
     }
 }
-2. BY USING USER INPUTS
+
+2. BY USER INPUTS
 import java.util.Scanner; // or import java.util.*;
 class Main{
     public static void main(String[] args){
