@@ -73,13 +73,27 @@ class Main{
  class Main{
      public static void main(String[] args){
          Scanner sc = new Scanner(System.in);
-         int a = sc.nextInt(); //a=84
+         int a = sc.nextInt(); 
          if (a>0)
-         System.out.printf("%d is Positive Number",a);
+         System.out.print("Positive");
          else if (a<0)
-         System.out.printf("%d is Negative Number.",a);
+         System.out.print("Negative");
          else
-         System.out.printf("The Entered Number is zero");
+         System.out.print("zero");
+         sc.close();
+     }
+ }
+
+8.CHECK THE ENTERED NUMBER IS DIVISIBLE BY 3 OR NOT (IF NOT:DISPLAY THE REMAINDER)
+ import java.util.*;
+ class Main{
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int a = sc.nextInt(); 
+         if ((a%3)==0)
+         System.out.print("DIVISIBLE BY 3");
+         else
+         System.out.printf("NOT DIVISIBLE BY 3 AND REMAINDER IS %d",a%3);
          sc.close();
      }
  }
