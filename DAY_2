@@ -67,3 +67,19 @@ class Main{
          sc.close();
      }
  }
+
+7.CHECK THE ENTERED NUMBER IS POSITIVE OR NEGATIVE OR ZERO
+ import java.util.*;
+ class Main{
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int a = sc.nextInt(); //a=84
+         if (a>0)
+         System.out.printf("%d is Positive Number",a);
+         else if (a<0)
+         System.out.printf("%d is Negative Number.",a);
+         else
+         System.out.printf("The Entered Number is zero");
+         sc.close();
+     }
+ }
