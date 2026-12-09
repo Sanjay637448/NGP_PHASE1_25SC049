@@ -37,7 +37,7 @@ class Main{
     }
 }
 
-3. CALCULATION USING SWITCH
+3.SWITCH
 ']\
 class Main{
     public static void main(String[] args){
@@ -73,4 +73,49 @@ class Main{
     }
 }
 
-5.
+5.MULTIPLICATION TABLE WITHOUT USING *
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c=0;
+        for(int i=1;i<=a;i++){
+            c=c+b;
+            System.out.printf("%d x %d = %d\n",i,b,c);
+        }
+    }
+}
+
+6.COUNT THE NUMBER OF DIGITS IN THE GIVEN NUMBER
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int c=0;
+        while(a!=0){
+            a/=10;
+            c++;
+        }
+        System.out.println("Count = "+c);
+    }
+}
+
+7.SUM OF DIGITS IN THE GIVEN INPUT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int sum=0;
+        while(a!=0){
+            sum+=a%10;
+            a/=10;
+        }
+        System.out.println("Sum of Digits : "+sum);
+    }
+}
+
+8.
