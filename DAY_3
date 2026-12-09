@@ -118,4 +118,38 @@ class Main{
     }
 }
 
-8.
+8.REVERSE THE DIGIT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int d=0;
+        int rev=0;
+        while(a!=0){
+            d=a%10;
+            a/=10;
+            rev=rev*10+d;
+        }
+        System.out.println("Reverse : "+rev);
+    }
+}
+
+9.COUNT THE OCCURENCE OF A NUMBER
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int n = sc.nextInt();
+        int d=0;
+        int cnt=0;
+        while(a!=0){
+            d=a%10;
+            if (d==n){
+            cnt++; }
+            a/=10;
+        }
+        System.out.println("count : "+cnt);
+    }
+}
