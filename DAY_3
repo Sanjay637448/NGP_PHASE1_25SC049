@@ -1,0 +1,76 @@
+1. CHECK THE RAILWAY TIME IS VALID OR NOT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int h = sc.nextInt();
+        int m = sc.nextInt();
+        int s = sc.nextInt();
+        if((h>=0 && h<24) && (m>=0 && m<=60) && (s>=0 && s<60))
+            System.out.println("VALID");
+        else
+            System.out.println("INVALID");
+        
+    }
+}
+
+2. BREAK STATEMENTS (SWITCH)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int c = sc.nextInt();
+        switch(c){
+            case 1:
+                System.out.println("CSE"); break;
+            case 2:
+                System.out.println("EEE"); break;
+            case 3:
+                System.out.println("CSBS"); break;
+            case 4:
+                System.out.println("CS"); break;
+            case 5:
+                System.out.println("AIML"); break;
+            default:
+                System.out.println("INVALID");
+        }
+    }
+}
+
+3. CALCULATION USING SWITCH
+']\
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int d;
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        char c = sc.next().charAt(0);
+        switch(c){
+            case '+':
+                d = a+b;
+                System.out.println("SUM: "+d); break;
+            case '-':
+                d = a-b;
+                System.out.println("DIFFERENCE: "+d); break;
+            default:
+                System.out.println("INVALID");
+        }
+    }
+}
+
+4. GET STARTING AND ENDING VALUE FROM USER AND DISPLAY IT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int d;
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        for(int i=a;a<b;a++){
+            System.out.print(a+" ");
+        }
+    }
+}
+
+5.
