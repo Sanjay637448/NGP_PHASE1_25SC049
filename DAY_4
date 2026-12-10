@@ -30,9 +30,9 @@ public class Main
 		    cnt++; 
 		    break;  //TERMINATE THE LOOP WHEN WE FIND 1'S FACTOR IN THE GIVEN HALF 
 		}
-		if(cnt==0)  //IF IT CONSIST 1 FACTOR OTHER THAN 0 AND N 
-		System.out.println(n+" is a Prime number.");
-		else
+		if(cnt==1)  //IF IT CONSIST 1 FACTOR OTHER THAN 0 AND N 
 		System.out.println(n+" is not a Prime number.");
+		else
+		System.out.println(n+" is a Prime number.");
 	}
 }
