@@ -45,6 +45,9 @@ public class Main
 		Scanner sc = new Scanner(System.in);
 		int n = sc.nextInt();
 		int m = sc.nextInt();
+		while(n<=1){ 	//IF THE NUMBER IS LESS THAN OR EQUAL TO 1 MEANS. EG:N=0
+		    n=n+1;
+		}
 		for(int i=n;i<=m;i++){
 		    int c=0;
 		    for(int j=2;j<=i/2;j++){
