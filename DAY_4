@@ -282,11 +282,11 @@ public class Main
 13. BASE CASES USING NUMBER PATTERNS
 i) BASE 1
 import java.util.*;
-public class Main
-{
-	public static void main(String[] args) {
-		Scanner sc = new Scanner(System.in);
-		int n = sc.nextInt();
+public class Main														11111
+{																		22222	
+	public static void main(String[] args) {							33333	
+		Scanner sc = new Scanner(System.in);							44444
+		int n = sc.nextInt();											55555
 		int a,b;
 		for(a=1;a<=n;a++,System.out.println()){
 		    for(b=1;b<=n;b++)
@@ -355,6 +355,68 @@ public class Main
 		    for(b=0;b<=a;b++){
 		        c++;
 		        System.out.print(c+" ");
+		    }
+		}
+	}
+}
+
+vi)
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a,b;
+		int c=0;
+		for(a=0;a<n;a++,System.out.println()){
+		    for(b=0;b<n;b++){
+		        c++;
+		        System.out.print(c+" ");
+		    }
+		}
+	}
+}
+
+vii)
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a,b;
+		for(a=0;a<n-1;a++,System.out.println()){
+		    for(b=0;b<=a;b++)
+		        System.out.print(a+1);
+		}
+		for(a=n;a>0;a--,System.out.println()){
+		    for(b=n;b>n-a;b--)
+		        System.out.print(a); 
+		}
+	}
+}
+
+viii)
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a,b;
+		for(a=1;a<=n;a++,System.out.println()){
+		    int c=0;
+		    int d=1;
+		    for(b=1;b<=a;b++){
+		        if(a%2==0){
+		        c+=2;
+		        System.out.print(c+" ");
+		        }
+		        else{
+		            System.out.print(d+" ");
+		            d+=2;
+		        }
 		    }
 		}
 	}
