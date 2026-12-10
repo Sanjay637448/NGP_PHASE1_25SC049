@@ -91,5 +91,21 @@ public class Main
 	}
 }
 
-5.
+5. BASE 1 AND 3
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a,b;
+		for(a=0;a<n;a++){
+		    System.out.print("\n");
+		    for(b=0;b<n-a;b++)
+		        System.out.print(" ");
+		    for(b=0;b<n;b++)
+		        System.out.print("*");
+		}
+	}
+}
 
