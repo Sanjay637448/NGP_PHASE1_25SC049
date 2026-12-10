@@ -36,3 +36,25 @@ public class Main
 		System.out.println(n+" is a Prime number.");
 	}
 }
+
+3.DISPLAY THE PRIME NUMBERS BETWEEN RANGE
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int m = sc.nextInt();
+		for(int i=n;i<=m;i++){
+		    int c=0;
+		    for(int j=2;j<=i/2;j++){
+		        if(i%j==0){
+		            c++;
+		            break;
+		        }
+		    }
+		  if(c==0)
+		  System.out.print(i+" ");
+		}
+	}
+}
