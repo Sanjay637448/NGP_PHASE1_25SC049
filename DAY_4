@@ -91,6 +91,13 @@ public class Main
 	}
 }
 
+
+(N=5 ; ROW,COL)
+BASE 1 : COL<N 
+BASE 2 : COL<ROW
+BASE 3 : COL< N-ROW
+BASE 4 : 2*ROW-1
+
 5. BASE 1 AND 3
 import java.util.*;
 public class Main
@@ -109,3 +116,79 @@ public class Main
 	}
 }
 
+6.BASE 2 AND 1
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a,b;
+		for(a=0;a<n;a++){
+		    System.out.print("\n");
+		    for(b=0;b<a;b++)
+		        System.out.print(" ");
+		    for(b=0;b<n;b++)
+		        System.out.print("*");
+		}
+	}
+}
+
+7.BASE 3 AND 2 AND 3
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a,b;
+		for(a=0;a<n;a++){
+		    System.out.print("\n");
+		    for(b=0;b<n-a;b++)
+		        System.out.print("*");
+		    for(b=0;b<=a;b++)
+		        System.out.print(" ");
+		    for(b=0;b<n-a;b++)
+		        System.out.print("*");
+		}
+	}
+}
+
+8.BASE 2 AND 3 AND 2
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a,b;
+		for(a=0;a<n;a++){
+		    System.out.print("\n");
+		    for(b=0;b<=a;b++)
+		        System.out.print("*");
+		    for(b=0;b<n-a-1;b++)
+		        System.out.print(" ");
+		    for(b=0;b<=a;b++)
+		        System.out.print("*");
+		}
+	}
+}
+
+9. BASE 2 AND BASE 3
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a,b;
+		for(a=0;a<n-1;a++,System.out.println()){
+		    for(b=0;b<=a;b++)
+		        System.out.print("*");
+		}
+		for(a=0;a<n;a++,System.out.println()){
+		    for(b=0;b<n-a;b++)
+		        System.out.print("*");
+		}
+	}
+}
