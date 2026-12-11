@@ -279,3 +279,77 @@ public class Main{
 	    System.out.println("Element Found at Position : "+a);
 	}
 }
+
+7.SUM OF 1ST AND LAST DIGIT IN GIVEN NUMBER (IF NUMBER<0,TURN TO POSITIVE)
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int s=0,a,b=0,m=0;
+        int z=0;
+        if(n>0){
+        z=1;
+        }
+        else{
+        m=-n;
+        n=m;
+        z=1;
+        }
+        if(z==1){
+        while(n!=0){
+            a=n%10;
+            if (n>-1 && n<10)
+            b+=n;
+            s=s*10+a;
+            if(s>-1 && s<10)
+            b=s;
+            n/=10;
+            }
+    }
+    System.out.println(b);
+    sc.close();
+    }
+}
+
+8. FIBONACCI LAST SERIES NUMBER OF ENTERED INPUT
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int a=0,b=1,t=0;
+        for(int i=1;i<n;i++){
+            t=a+b;
+            a=b;
+            b=t;
+        }
+        System.out.println(t);
+        sc.close();
+    }
+}
+
+9.
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);					//  3
+        int n = sc.nextInt();										1 2 3
+        int s=0,x=1;												6 5 4
+        for(int i=0;i<n;i++,System.out.println()){					7 8 9
+            if(i%2==0){
+                for(int j=0;j<n;j++){
+                    System.out.println(x++ +" ");
+                }
+            }
+            else{
+            for(int j=0;j<n;j++){
+                s=x+n-1;
+                System.out.print(s-j+" ");
+            	}
+            	x+=n;
+        	}
+        }
+        sc.close();
+    }
+}
