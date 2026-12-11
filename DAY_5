@@ -221,4 +221,61 @@ public class Main{
 	}
 }
 
-7.
+7. SWAPPING OF ARRAY ELEMENTS POSITION
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {						
+	    Scanner sc = new Scanner(System.in);							
+	    int n = sc.nextInt();											  
+	    int arr[]=new int[n];
+	    int s=0;
+	    int e=n-1;
+	    for(int i=0;i<n;i++)
+	        arr[i]=sc.nextInt();
+	    System.out.print("\nBefore Swapping: ");
+	    for(int i=0;i<n;i++)
+	        System.out.print(arr[i]+" ");
+	    for(int i=0;i<n;i++){
+	        if(s==e){
+	            break;
+	        }
+	        else{
+	            int temp=arr[s];
+	            arr[s]=arr[e];
+	            arr[e]=temp;
+	            s++;
+	            e--;
+	        }
+	    }
+	    System.out.print("\nAfter Swapping: ");
+	    for(int i=0;i<n;i++)
+	        System.out.print(arr[i]+" ");
+	}
+}
+
+6.CHECK THE ELEMENT IS PRESENT OR NOT
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {						
+	    Scanner sc = new Scanner(System.in);							
+	    int n = sc.nextInt();
+	    int arr[]=new int[n];
+	    int found=0;
+	    for(int i=0;i<n;i++)
+	        arr[i]=sc.nextInt();
+	    System.out.print("Search Element:");
+	    int s = sc.nextInt();
+	    int a=0;
+	    for(int i=0;i<n;i++){
+	        if(arr[i]==s){
+	        found++;
+	        a=i+1;
+	        break;
+	        }
+	    }
+	    if(found==0)
+	    System.out.println("Element Not Found.");
+	    else
+	    System.out.println("Element Found at Position : "+a);
+	}
+}
