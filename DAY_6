@@ -10,7 +10,7 @@ public class Main{
 		    arr[i]=sc.nextInt();
 		    sum+=arr[i];
 		}
-		for(int i=1;i<=n;i++)
+		for(int i=1;i<=n;i++)   // or we use s=n(n+1)/2
 		s+=i;
 		int e=s-sum;
 		System.out.println("Missing Element : "+e);
