@@ -10,11 +10,69 @@ public class Main{
 		    arr[i]=sc.nextInt();
 		    sum+=arr[i];
 		}
-		for(int i=1;i<=n;i++)   // or we use s=n(n+1)/2
+		for(int i=1;i<=n;i++)   // or we use s=n*(n+1)/2
 		s+=i;
 		int e=s-sum;
 		System.out.println("Missing Element : "+e);
 	}
 }
 
-2.
+2. FIND THE UNIQUE ELEMENT IN THE GIVEN ARRAY
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int arr[] = new int[n];
+		int ans=0;
+		for(int i=0;i<n;i++){
+		    arr[i]=sc.nextInt();
+		    ans^=arr[i]
+		}
+		System.out.println("Unique Element : "+ans);
+	}
+}
+
+3. GET USER INPUT AND DISPLAY 2D ARRAY
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int m = sc.nextInt();
+		int arr[][] = new int[n][m];
+		for(int i=0;i<n;i++){
+		    for(int j=0;j<m;j++){
+		        arr[i][j]=sc.nextInt();
+		    }
+		}
+		for(int i=0;i<n;i++,System.out.println()){
+		    for(int j=0;j<m;j++){
+		        System.out.print(arr[i][j]+" ");
+		    }
+		}
+	}
+}
+
+4. DISPALY MAIN AND SECONDARY DIAGONAL ELEMENTS
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int sum=0;
+		int arr[][] = new int[n][n];
+		for(int i=0;i<n;i++){
+		    for(int j=0;j<n;j++){
+		        arr[i][j]=sc.nextInt();
+		    }
+		}
+		for(int i=0;i<n;i++){
+		        System.out.print(arr[i][i]+" ");
+		    }
+		System.out.println();
+		for(int i=0;i<n;i++){
+		        System.out.print(arr[i][n-i-1]+" ");
+		    }
+	}
+}
