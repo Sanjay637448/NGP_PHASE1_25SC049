@@ -23,4 +23,75 @@ public class Main{
     }
 }
 
-3.
+3. COUNT THE NUMBER OF WORDS IN STRING
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String h = sc.nextLine().trim();
+	    System.out.println("Entered String : "+h);
+	    int cnt=0;
+	    for(char c:h.toCharArray()){
+	        if(c==' ')
+	        cnt++;
+	    }
+	    System.out.println("Number of words in String : "+(cnt+1));
+    }
+}
+
+4. COUNT THE NUMBER OF VOWELS IN THE GIVEN STRING
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String h = sc.nextLine().trim();
+	    System.out.println("Entered String : "+h);
+	    int cnt=0;
+	    String a = h.toLowerCase();
+	    for(char c:a.toCharArray()){
+	        if(c=='a'|| c=='e' || c=='i' || c=='o' || c=='u')
+	        cnt++;
+	    }
+	    System.out.println("VOWELS COUNT : "+cnt);
+    }
+}
+
+5. CONVERT THE STRING FROM UPPER TO LOWER AND LOWER TO UPPER AND LEAVE THE SPECIAL SYMBOL
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String h = sc.nextLine().trim();
+	    System.out.println("Entered String : "+h);
+	    int cnt=0;
+	    System.out.print("Coverted String: ");
+	    for(char c:h.toCharArray()){
+	        if(c>=65 && c<=90){				//or (c>='A' && c<='Z')
+	        c+=32;
+	        System.out.print(c);
+	        }
+	        else if(c>=97 && c<=122){		//or (c>='a' && c<='z')
+	        c-=32;
+	        System.out.print(c);
+	        }
+	        else
+	        System.out.print(c);
+	    }
+    }
+}
+
+6. REVERSE THE STRING WITHOUT USING BUILT IN METHODS
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String h = sc.nextLine().trim();
+	    System.out.println("Entered String : "+h);
+	    int cnt=0;
+	    String rev="";
+	    System.out.print("Reversed String: ");
+	    for(char c:h.toCharArray())
+	        rev=c+rev;
+	    System.out.print(rev);
+    }
+}
