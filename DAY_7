@@ -144,4 +144,30 @@ public class Main{
     }
 }
 
-10.
+10. DELETE THE SPECIFIC RANGE OF STRING CONTENT
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s1 = sc.nextLine();
+	    int st = sc.nextInt();
+	    int en = sc.nextInt();
+	    StringBuilder sb = new StringBuilder(s1);
+	    sb.delete(st,en);
+	    System.out.println(sb);
+    }
+}
+
+11. DELETE THE PARTICULAR INDEX VALUE IN STRING
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s1 = sc.nextLine();
+	    int st = sc.nextInt();
+	    int en = sc.nextInt();
+	    StringBuilder sb = new StringBuilder(s1);
+	    sb.deleteCharAt(st);
+	    System.out.println(sb);
+    }
+}
