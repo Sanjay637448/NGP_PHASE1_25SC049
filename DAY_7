@@ -95,3 +95,38 @@ public class Main{
 	    System.out.print(rev);
     }
 }
+
+7. FIND AND DISPLAY THE UNIQUE CHARCTERS AND FREQUENCY OF THE CHARACTERS IN THE STRING
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String h = sc.nextLine().trim();
+	    System.out.println("Entered String : "+h);
+	    int arr[]=new int[256];
+	    
+	    for(char c:h.toCharArray())
+	        arr[c]++;
+	        
+	    for(int i=0;i<256;i++)
+	        if(arr[i]==1)
+	            System.out.print((char)i);
+    }
+}
+
+8. CHECK WHETHER THE STRING IS A PALINDROME OR NOT
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String h = sc.nextLine().trim();
+	    System.out.println("Entered String : "+h);
+	    String rev="";
+	    for(char c:h.toCharArray())
+	        rev=c+rev;
+	    if(h.equals(rev))
+	        System.out.print("The given String is a Palindrome.");
+	    else   
+	        System.out.print("The given String is not a Palindrome.");
+    }
+}
