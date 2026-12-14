@@ -104,7 +104,7 @@ public class Main{
 	    String h = sc.nextLine().trim();
 	    System.out.println("Entered String : "+h);
 	    int arr[]=new int[256];
-	    
+	     
 	    for(char c:h.toCharArray())
 	        arr[c]++;
 	        
