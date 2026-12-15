@@ -172,3 +172,21 @@ public class Main{
 	    System.out.println(sb);
     }
 }
+
+12. DISPLAY THE LONGEST STRING
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    String s = sc.nextLine();
+	    String[] a=s.split(" ");
+	    int len=0;
+	    String longe="";
+	    for(String w:a)
+	        if(w.length()>longe.length()){
+	        longe=w;
+	        len=w.length();
+	    }System.out.println(longe);
+	    System.out.println(len);
+	}
+}
