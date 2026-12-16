@@ -1,0 +1,11 @@
+1. DEFAULT CONSTRUCTOR
+public class Main{
+    int roll;
+    String name;
+    Main(){
+        System.out.println(roll+" "+name);
+    }
+	public static void main(String[] args) {
+	    Main a = new Main();
+	}
+}
