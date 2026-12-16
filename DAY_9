@@ -9,3 +9,23 @@ public class Main{
 	    Main a = new Main();
 	}
 }
+
+2. PARAMETERISED CONSTRUCTOR
+import java.util.*;
+public class Main{
+    int roll;
+    String name;
+    Main(int roll,String name){
+        this.roll=n;
+        this.name=s;
+        System.out.println(roll+" "+name);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    String s = sc.nextLine();
+	    Main a = new Main(n,s);
+	}
+}
+
+3. 
