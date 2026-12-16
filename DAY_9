@@ -54,23 +54,23 @@ public class Main{
 4. SIMPLE INTERESTS 
 import java.util.*;
 public class Main{
-    int pr;
-    int rate;
-    int time;
-    Main(int p,int r,int t){
+    double pr;
+    double rate;
+    double time;
+    Main(double p,double r,double t){
         this.pr=p;
         this.rate=r;
         this.time=t;
     }
     void display(){
-        int si=(pr*rate*time)/100;
+        double si=(pr*rate*time)/100;
         System.out.println("Simple Interests :"+si);
     }
 	public static void main(String[] args) {
 	    Scanner sc = new Scanner(System.in);
-	    int p = sc.nextInt();
-	    int r = sc.nextInt();
-	    int t = sc.nextInt();
+	    double p = sc.nextDouble();
+	    double r = sc.nextDouble();
+	    double t = sc.nextDouble();
 	    Main a = new Main(p,r,t);
 	    a.display();
 	}
