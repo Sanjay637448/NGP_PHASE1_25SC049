@@ -50,3 +50,28 @@ public class Main{
 	    a.display();
 	}
 }
+
+4. SIMPLE INTERESTS 
+import java.util.*;
+public class Main{
+    int pr;
+    int rate;
+    int time;
+    Main(int p,int r,int t){
+        this.pr=p;
+        this.rate=r;
+        this.time=t;
+    }
+    void display(){
+        int si=(pr*rate*time)/100;
+        System.out.println("Simple Interests :"+si);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int p = sc.nextInt();
+	    int r = sc.nextInt();
+	    int t = sc.nextInt();
+	    Main a = new Main(p,r,t);
+	    a.display();
+	}
+}
