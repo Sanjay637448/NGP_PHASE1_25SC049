@@ -235,11 +235,11 @@ public class Main{
 	    System.out.print("\nBefore Swapping: ");
 	    for(int i=0;i<n;i++)
 	        System.out.print(arr[i]+" ");
-	    for(int i=0;i<n;i++){
-	        if(s==e){
-	            break;
-	        }
-	        else{
+	    for(int i=0;i<n;i++){				//OR  while(s<e){
+	        if(s==e){								int temp=arr[s];
+	            break;								....
+	        }										e--;
+	        else{									}
 	            int temp=arr[s];
 	            arr[s]=arr[e];
 	            arr[e]=temp;
