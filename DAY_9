@@ -28,4 +28,25 @@ public class Main{
 	}
 }
 
-3. 
+3. AREA OF RECTANGLE USING CONSTRUCTOR
+import java.util.*;
+public class Main{
+    int len;
+    int bre;
+    Main(int l,int b){
+        this.len=l;
+        this.bre=b;
+        System.out.println(len+" "+bre);
+    }
+    void display(){
+        int i=len*bre;
+        System.out.println("Area of Rectangle:"+i);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int l = sc.nextInt();
+	    int b = sc.nextInt();
+	    Main a = new Main(l,b);
+	    a.display();
+	}
+}
