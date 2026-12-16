@@ -95,3 +95,49 @@ public class Main{
 	    a.display();
 	}
 }
+
+7. CHECK PERFECT SQUARE USING METHOD WITH NO ARGUMENTS AND NO RETURN TYPE
+import java.util.*;
+public class Main{
+    void perfectsquare(){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int x=0;
+        for(int i=1;i<n/2;i++){
+            if(i*i==n){
+            x=1;
+            System.out.println("PERFECT SQUARE!");
+            break;
+            }
+        }
+            if(x==0)
+            System.out.println("NOT A PERFECT SQUARE!");
+    }
+	public static void main(String[] args) {
+	    Main ob = new Main();
+	    ob.perfectsquare();
+	}
+}
+
+8. CHECK PERFECT CUBE USING METHOD WITH NO ARGUMENTS AND RETURN TYPE
+import java.util.*;
+public class Main{
+    void pc(int n){
+        int x=0;
+        for(int i=1;i<n;i++){
+            if(i*i*i==n){
+            x=1;
+            System.out.println("PERFECT CUBE!");
+            break;
+            }
+        }
+            if(x==0)
+            System.out.println("NOT A PERFECT CUBE!");
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    Main ob = new Main();
+	    ob.pc(n);
+	}
+}
