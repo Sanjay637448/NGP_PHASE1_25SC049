@@ -75,3 +75,23 @@ public class Main{
 	    a.display();
 	}
 }
+
+6. SQUARE AND CUBE OF A NUMBER
+import java.util.*;
+public class Main{
+    int pr;
+    Main(int p){
+        this.pr=p;
+    }
+    void display(){
+        int sq=pr*pr;
+        int cu=(pr*pr*pr);
+        System.out.println("Square : "+sq+"\nCube : "+cu);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int p = sc.nextInt();
+	    Main a = new Main(p);
+	    a.display();
+	}
+}
