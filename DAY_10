@@ -131,6 +131,7 @@ public class Main{
 
 5. ACCOUNT INFORMATION USING ACCESS MODIFIERS
 
+import java.util.*;
 class BankAccount{
     private String accountHolder;
     private double balance;
@@ -165,10 +166,19 @@ class BankAccount{
 }
 class Main{
     public static void main(String[] args){
-        BankAccount o = new BankAccount("Sanjay",18000);
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter Name: ");
+        String n = sc.next();
+        System.out.print("Enter Amount: ");
+        double i = sc.nextDouble();
+        BankAccount o = new BankAccount(n,i);
         System.out.println("Account Holder Name: "+o.getAccountHolder());
         System.out.println("Account Balance: "+o.getBalance());
-        o.deposit(5000);
-        o.withdraw(6000);
+        System.out.print("Deposit Amount: ");
+        double dep = sc.nextDouble();
+        System.out.print("Withdrawn Amount: ");
+        double wit = sc.nextDouble();
+        o.deposit(dep);
+        o.withdraw(wit);
     }
 }
