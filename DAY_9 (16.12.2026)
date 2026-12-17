@@ -2,7 +2,7 @@
 public class Main{
     int roll;
     String name;
-    Main(){
+    Main(){ 
         System.out.println(roll+" "+name);
     }
 	public static void main(String[] args) {
