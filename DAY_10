@@ -37,9 +37,52 @@ class son extends father{
 public class Main{
 	public static void main(String[] args) {
 		son ob1 = new son();
-		System.out.println("Multilevel Inheitance!");
+		System.out.println("----Multilevel Inheitance----");
+		System.out.println("Son Properties");
 		ob1.g1();
 		ob1.g2();
 		ob1.g3();
+		System.out.println("Father Properties:");
+		father ob2 = new father();
+		ob2.g2();
+		ob2.g1();
+		System.out.println("GrandFather Properties:");
+		grandfather ob3 = new grandfather();
+		ob3.g1();
 	}
 }
+
+3. HIERARCHICAL INHERITANCE
+class father{
+    void g1(){
+        System.out.println("GOLD");
+    }
+}
+class son extends father{
+    void g2(){
+        System.out.println("SILVER");
+    }
+}
+class daughter extends father{
+    void g3(){
+        System.out.println("Bronze");
+    }
+}
+public class Main{
+	public static void main(String[] args) {
+		son ob1 = new son();
+		System.out.println("----Hierarchical Inheitance----");
+		System.out.println("Son Properties");
+		ob1.g1();
+		ob1.g2();
+		System.out.println("Daughter Properties:");
+		daughter ob2 = new daughter();
+		ob2.g1();
+		ob2.g3();
+		System.out.println("Father Properties:");
+		father ob3 = new father();
+		ob3.g1();
+	}
+}
+
+4.
