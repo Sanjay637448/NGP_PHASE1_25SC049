@@ -85,4 +85,46 @@ public class Main{
 	}
 }
 
-4.
+4. HYBRID INHERITANCE
+class grandfather{
+    void g1(){
+        System.out.println("Thaatha");
+    }
+}
+class father extends grandfather{
+    void g2(){
+        System.out.println("Appa");
+    }
+}
+class son extends father{
+    void g3(){
+        System.out.println("son");
+    }
+}
+class mother extends father{
+    void g21(){
+        System.out.println("Amma");
+    }
+}
+public class Main{
+	public static void main(String[] args) {
+		son ob1 = new son();
+		System.out.println("----Hybrid Inheitance----");
+		System.out.println("Grandfather Properties");
+		ob1.g1();
+		System.out.println("\nFather Properties");
+		father ob2 = new father();
+		ob2.g1();
+		ob2.g2();
+		System.out.println("\nMother Properties");
+		mother ob3 = new mother();
+		ob3.g1();
+		ob3.g2();
+		ob3.g21();
+		System.out.println("\nSon Properties");
+		son ob4 = new son();
+		ob4.g1();
+		ob4.g2();
+		ob4.g3();
+	}
+}
