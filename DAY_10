@@ -183,7 +183,7 @@ class Main{
     }
 }
 
-6. SUPER KEYWORD
+6. SUPER VARIABLE
 class A{
     int a=10;
     void display(){
@@ -203,5 +203,33 @@ class Main{
         ob.display();
         A ob1 = new A();
         ob1.display();
+    }
+}
+
+7. SUPER METHOD
+class A{
+    int a=10;
+    A(){
+        System.out.println("Super class Constructor");
+    }
+    void display(){
+        System.out.println("Super Class");
+    }
+}
+class B extends A{
+    int a=15;
+    B(){
+        super.display();
+        System.out.println("Sub class Constructor");
+    }
+    void display(){
+        System.out.println("Sub class");
+        System.out.println(super.a);
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        B ob=new B();
+        ob.display();
     }
 }
