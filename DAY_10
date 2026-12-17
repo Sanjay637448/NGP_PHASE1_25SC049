@@ -17,3 +17,29 @@ public class Main
 		ob.g1();
 	}
 }
+
+2. MULTILEVEL INHERITANCE
+class grandfather{
+    void g1(){
+        System.out.println("Gold");
+    }
+}
+class father extends grandfather{
+    void g2(){
+        System.out.println("Diamond");
+    }
+}
+class son extends father{
+    void g3(){
+        System.out.println("Platinum");
+    }
+}
+public class Main{
+	public static void main(String[] args) {
+		son ob1 = new son();
+		System.out.println("Multilevel Inheitance!");
+		ob1.g1();
+		ob1.g2();
+		ob1.g3();
+	}
+}
