@@ -128,3 +128,47 @@ public class Main{
 		ob4.g3();
 	}
 }
+
+5. ACCOUNT INFORMATION USING ACCESS MODIFIERS
+
+class BankAccount{
+    private String accountHolder;
+    private double balance;
+    BankAccount(String name,double bal){
+        this.accountHolder=name;
+        if(bal>=0)
+        this.balance=bal;
+    }
+    public String getAccountHolder(){
+        return accountHolder;
+    }
+    public double getBalance(){
+        return balance;
+    }
+    public void deposit(double amount){
+        if(amount>0){
+            balance=balance+amount;
+            System.out.println("Amount Deposited");
+        }
+        else{
+            System.out.println("Invalid Deposit Amount");
+        }
+    }
+    public void withdraw(double amount){
+        if(amount<=balance && amount>0){
+            balance-=amount;
+            System.out.println("Available Balance : "+balance);
+        }
+        else
+        System.out.println("Invalid Balance or Invalid Amount!");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        BankAccount o = new BankAccount("Sanjay",18000);
+        System.out.println("Account Holder Name: "+o.getAccountHolder());
+        System.out.println("Account Balance: "+o.getBalance());
+        o.deposit(5000);
+        o.withdraw(6000);
+    }
+}
