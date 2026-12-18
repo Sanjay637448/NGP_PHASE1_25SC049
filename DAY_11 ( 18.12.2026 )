@@ -56,3 +56,64 @@ public class Main{
 	    n.add(a,d);
 	}
 }
+
+4. FIND STUDENT TOTAL MARKS USING POLYMORPHISM ( DIFFERENT NUMBER OF PARAMETERS )
+import java.util.*;
+class Student{
+    String name;
+    long reg;
+    Student(String na,long r){
+        this.name=na;
+        this.reg=r;
+    }
+    void display(String name,long reg){
+        System.out.print("\nName : "+name+"\nRegister Number : "+reg);
+    }
+        void total(int a , int b){
+            System.out.println("\nTotal Marks : "+(a+b));
+        }
+        void total(int a , int b,int c){
+            System.out.println("\nTotal Marks : "+(a+b+c));
+        }
+        void total(int a , int b,int c,int d){
+            System.out.println("\nTotal Marks : "+(a+b+c+d));
+        }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    
+	    System.out.print("Enter Name: ");
+	    String na=sc.next();
+	    System.out.print("\nEnter Register Number: ");
+	    long r= sc.nextLong();
+	    System.out.print("\nEnter number of Subject: ");
+	    int n = sc.nextInt();
+	    Student ob = new Student(na,r);
+	    if(n>4){
+	        System.out.println("Invalid Number of Subjects!");
+	    }
+	    else{
+	    System.out.print("\nEnter Subject 1 marks: ");
+	    int a = sc.nextInt();
+	    System.out.print("\nEnter Subject 2 marks: ");
+	    int b = sc.nextInt();
+	    if(n==2){
+	        ob.display(na,r);
+	        ob.total(a,b);
+	    }
+	    else if(n==3){
+	        System.out.print("\nEnter Subject 3 marks: ");
+	        int c = sc.nextInt();
+	        ob.display(na,r);
+	        ob.total(a,b,c);
+	    }
+	    else if(n==4){
+	        System.out.print("\nEnter Subject 3 marks: ");
+	        int c = sc.nextInt();
+	        System.out.print("\nEnter Subject 4 marks: ");
+	        int d = sc.nextInt();
+	        ob.display(na,r);
+	        ob.total(a,b,c,d);
+	    }
+	    }
+	}
+}
