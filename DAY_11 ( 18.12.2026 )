@@ -204,3 +204,25 @@ class Main{
         c.Area();
     }
 }
+
+7. ABSTRACT
+abstract class Vehicle{
+    abstract void start();
+    
+}
+class car extends Vehicle{
+    void star(){
+        System.out.println("Car Starts");
+    }
+}
+class bike extends Vehicle{
+    void start(){
+        System.out.println("Bike Starts");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        car a = new car();
+        a.star();
+    }
+}
