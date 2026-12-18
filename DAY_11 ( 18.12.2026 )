@@ -1,1 +1,39 @@
+1. METHOD OVERLOADING     //DIFFERENT NUMBER OF PARAMETERS
+import java.util.*;  
+public class Main{
+    void add(int a,int b){
+        System.out.println(a+b);
+    }
+    void add(int a , int b , int c){
+        System.out.println(a+b+c);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int a = sc.nextInt();
+	    int b = sc.nextInt();
+	    int c = sc.nextInt();
+	    Main n =new Main();
+	    n.add(a,b,c);
+	}
+}
 
+2. METHOD OVERLOADING    //DIFFERENT TYPES OF PARAMETERS
+import java.util.*;
+public class Main{
+    void add(double a,char b){
+        System.out.println(a+" "+b);
+    }
+    void add(int a , float b , double c){
+        System.out.println(a+b+c);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int a = sc.nextInt();
+	    float b = sc.nextFloat();
+	    double c = sc.nextDouble();
+	    char d = sc.next().charAt(0);
+	    Main n =new Main();
+	    n.add(a,b,c);
+	    n.add(c,d);
+	}
+}
