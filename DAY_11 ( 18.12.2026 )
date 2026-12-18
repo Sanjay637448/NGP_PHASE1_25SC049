@@ -117,3 +117,34 @@ class Student{
 	    }
 	}
 }
+
+5. METHOD OVERRIDING
+import java.util.*;
+class Payment{
+    void pay(){
+        System.out.println("Payment Should be processed by bank");
+    }
+}
+class gpay extends Payment{
+    void pay(){
+        System.out.println("Pin is Required.");
+    }
+}
+class cc extends Payment{
+    void pay(){
+        System.out.println("Expiry date and cvv is required.");
+    }
+}
+class dc extends Payment{
+    void pay(){
+        System.out.println("Uses Swiping of Card");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Payment a = new gpay();
+        a.pay();
+    }
+}
+
+6.
