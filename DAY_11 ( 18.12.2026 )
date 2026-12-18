@@ -147,4 +147,60 @@ class Main{
     }
 }
 
-6.
+6. METHOD OVERRIDING
+import java.util.*;
+class Shape{
+    void Area(){
+        System.out.println("calculate Area of Circle,Triangle,Rectangle.");
+    }
+}
+class circle extends Shape{
+    double r;
+    circle(double r){
+        this.r=r;
+    }
+    void Area(){
+        System.out.println("\nArea of Circle: "+(3.14*r*r));
+    }
+}
+class rectangle extends Shape{
+    double l,br;
+    rectangle(double l , double br){
+        this.l=l;
+        this.br=br;
+    }
+    void Area(){
+        System.out.println("\nArea of Rectangle: "+(l*br));
+    }
+}
+class triangle extends Shape{
+    double base,h;
+    triangle(double base , double h){
+        this.base=base;
+        this.h=h;
+    }
+    void Area(){
+        System.out.println("\nArea of Triangle: "+(0.5*base*h));
+    }
+}
+class Main{
+    public static void main (String[] args){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the Radius: ");
+        double r = sc.nextDouble();
+        System.out.print("Enter the Length ");
+        double l = sc.nextDouble();
+        System.out.print("Enter the Breadth: ");
+        double br = sc.nextDouble();
+        System.out.print("Enter the Base: ");
+        double base = sc.nextDouble();
+        System.out.print("Enter the Height: ");
+        double h = sc.nextDouble();
+        Shape a = new circle(r);
+        a.Area();
+        Shape b = new rectangle(l,br);
+        b.Area();
+        Shape c = new triangle(base,h);
+        c.Area();
+    }
+}
