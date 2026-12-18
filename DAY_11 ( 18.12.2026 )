@@ -248,3 +248,37 @@ class Main{
         ob.song();
     }
 }
+
+9.
+import java.util.*;
+interface Payment{
+    void pay(double amount);
+}
+class Google implements Payment{
+    public void pay(double amount){
+        System.out.println("Payment using Gpay");
+        System.out.println("Amount Paid"+amount);
+    }
+}
+class Credit implements Payment{
+    public void pay(double amount){
+        System.out.println("Payment using CreditCard");
+        System.out.println("Amount Paid"+amount);
+    }
+}
+
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        double amnt = sc.nextInt();
+        if (n==1){
+            Google ob = new Google();
+            ob.pay(amnt);
+        }
+        else{
+            Credit ob = new Credit();
+            ob.pay(amnt);
+        }
+    }
+}
