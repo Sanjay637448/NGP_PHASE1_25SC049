@@ -208,21 +208,43 @@ class Main{
 7. ABSTRACT
 abstract class Vehicle{
     abstract void start();
-    
 }
-class car extends Vehicle{
-    void star(){
+class Car extends Vehicle{
+    void start(){
         System.out.println("Car Starts");
     }
 }
-class bike extends Vehicle{
+class Bike extends Vehicle{
     void start(){
         System.out.println("Bike Starts");
     }
 }
 class Main{
     public static void main (String[] args) {
-        car a = new car();
-        a.star();
+        Car a = new Car();
+        a.start();
+    }
+}
+
+8. INTERFACE 
+interface cam{
+    void photo();
+}
+interface music{
+    void song();
+}
+class vivo implements cam,music{
+    public void photo(){
+        System.out.println("Clarity is Good");
+    }
+    public void song(){
+        System.out.println("Sound is Clear");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        vivo ob = new vivo();
+        ob.photo();
+        ob.song();
     }
 }
