@@ -193,4 +193,33 @@ public class Main {
 
 ----STACK----
 
-1. 
+1. STACK ELEMENT AND THEIR METHODS
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Stack <Integer> obj = new Stack<>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for(int i=0;i<n;i++)
+            obj.push(sc.nextInt());
+        System.out.println("Stack Elements: "+obj);
+        obj.pop();
+        System.out.println("Toppest Element: "+obj.peek());
+        System.out.println("Stack is Empty: "+obj.empty());
+        System.out.println(obj);
+        System.out.print("Element to Searched: ");
+        int a = sc.nextInt();
+        System.out.println(obj.search(a));
+        System.out.println(obj.add(60));
+        System.out.println("Element at Position 1 : "+obj.get(1));
+        System.out.println(obj.set(2,60));
+        System.out.println(obj.contains(60));
+        obj.remove(Integer.valueOf(40));
+        System.out.println(obj);
+        obj.clear();
+        System.out.println(obj);
+        System.out.println(obj.size());
+        System.out.println(obj.isEmpty());
+        System.out.println(obj.firstElement());
+    }
+}
