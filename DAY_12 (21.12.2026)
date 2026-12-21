@@ -10,7 +10,7 @@ public class Main
 	    obj.add(3.5);
 	    obj.add('s');
 	    obj.add("Sanjay");
-	    System.out.print(obj);
+	    System.out.print(obj);					// 10,20,3.5,'s','Sanjaj'
 	    
 	}
 }
@@ -41,7 +41,7 @@ public class Main
 	    obj.add(65);
 	    obj.add(56);
 	    obj.add(98);
-	    System.out.print(obj);
+	    System.out.print(obj);			//10,20,30,40,50
 	}
 }
 
@@ -57,7 +57,7 @@ public class Main
 	    obj.add(sc.nextInt());
 	    System.out.println(obj);
 	    obj.add(1,15);
-	    System.out.println(obj);
+	    System.out.println(obj);				//
 	    System.out.println(obj.get(3));
 	}
 }
