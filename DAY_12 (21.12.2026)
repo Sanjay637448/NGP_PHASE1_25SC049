@@ -151,17 +151,20 @@ public class Main
 	        tot+=m;
 	    }
 	    System.out.println();
+	    System.out.println("Total Amount: "+tot);
 	    if(tot<1000){
+	        System.out.println("Discount Offered : 10%");
 	        dis=tot*0.10;
 	    }
 	    else if(tot>=1000 && tot <3000){
+	        System.out.println("Discount Offered : 15%");
 	        dis=tot*0.15;
 	    }
 	    else{
+	        System.out.println("Discount Offered : 20%");
 	        dis=tot*0.2;
 	    }
 	    double fin = tot-dis;
-	    System.out.println("Total Amount: "+tot);
 	    System.out.println("Final Amount After Discount: "+fin);
 	}
 }
