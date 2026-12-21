@@ -62,7 +62,7 @@ public class Main
 	}
 }
 
-5. REPLACE AND REMOVE THE ELEMENT USING SET AND REMOVE METHOD 
+5. REPLACE AND REMOVE THE ELEMENT USING SET AND REMOVE METHOD (BASED ON POSITIONS (INDEX))
 import java.util.*;
 public class Main
 {
@@ -72,10 +72,52 @@ public class Main
 	    int n = sc.nextInt();
 	    for(int i=0;i<n;i++)
 	    obj.add(sc.nextInt());
-	    System.out.println(obj);
+	    System.out.println("Actual Elements:"+obj);
 	    obj.set(1,100);
-	    System.out.println(obj);
-	    System.out.println(obj.remove(2));
-	    System.out.println(obj);
+	    System.out.println("Elements After Replaced:"+obj);
+	    obj.remove(Integer.valueOf(30));
+	    System.out.println(obj.remove(Integer.valueOf(30)));
+	    System.out.println("List After All Changes:"+obj);
+	    System.out.println("Size of the List:"+obj.size());
 	}
 }
+
+6. CLEAR ALL THE ELEMENTS AND CHECK WHETHER IT IS EMPTY OR NOT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList <Integer> obj = new ArrayList<>();
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    for(int i=0;i<n;i++)
+	    obj.add(sc.nextInt());
+	    System.out.println("Actual Elements:"+obj);
+	    obj.set(1,100);
+	    System.out.println("Size of the List:"+obj.size());
+	    System.out.println("Whether the Object Contain Element 10: "+obj.contains(10));
+	    obj.clear();
+	    System.out.println(obj);
+	    System.out.println("Is the List is Empty: "+obj.isEmpty());
+	}
+}
+
+7. IDENTIFY INDEX AND LASTINDEX OF THE SPECIFIC ELEMENT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList <Integer> obj = new ArrayList<>();
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    for(int i=0;i<n;i++)
+	    obj.add(sc.nextInt());
+	    System.out.println("Actual Elements:"+obj);
+	    System.out.println("Size of the List:"+obj.size());
+	    System.out.println("Whether the Object Contain Element 10: "+obj.contains(10));
+	    System.out.println(obj.indexOf(10));
+	    System.out.println(obj.lastIndexOf(10));
+	}
+}
+
+8.
