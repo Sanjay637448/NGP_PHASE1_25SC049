@@ -61,3 +61,21 @@ public class Main
 	    System.out.println(obj.get(3));
 	}
 }
+
+5. REPLACE AND REMOVE THE ELEMENT USING SET AND REMOVE METHOD 
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList <Integer> obj = new ArrayList<>();
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    for(int i=0;i<n;i++)
+	    obj.add(sc.nextInt());
+	    System.out.println(obj);
+	    obj.set(1,100);
+	    System.out.println(obj);
+	    System.out.println(obj.remove(2));
+	    System.out.println(obj);
+	}
+}
