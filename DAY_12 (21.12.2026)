@@ -151,24 +151,25 @@ public class Main
 	        tot+=m;
 	    }
 	    System.out.println();
-	    System.out.println("Total Amount: "+tot);
+	    System.out.println("Total Amount: Rs."+tot);
 	    if(tot<1000){
-	        System.out.println("Discount Offered : no");
+	        System.out.println("No Discount");
 	        dis=0;
 	    }
 	    else if(tot>=1000 && tot <3000){
-	        System.out.println("Discount Offered : 10%");
+	        System.out.println("Discount Offered: 10%");
 	        dis=tot*0.10;
 	    }
 	    else if(tot>=3000 && tot <5000){
-	        System.out.println("Discount Offered : 15%");
+	        System.out.println("Discount Offered: 15%");
 	        dis=tot*0.15;
 	    }
 	    else{
-	        System.out.println("Discount Offered : 20%");
+	        System.out.println("Discount Offered: 20%");
 	        dis=tot*0.20;
 	    }
+	    System.out.println("Discount Amount: Rs."+dis);
 	    double fin = tot-dis;
-	    System.out.println("Final Amount After Discount: "+fin);
+	    System.out.println("Final Amount After Discount: Rs."+fin);
 	}
 }
