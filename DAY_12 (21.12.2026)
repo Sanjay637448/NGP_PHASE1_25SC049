@@ -1,1 +1,33 @@
+ARRAYLIST
+1. ADD ELEMENTS IN ARRAYLIST
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj = new ArrayList();
+	    obj.add(10);
+	    obj.add(20);
+	    obj.add(3.5);
+	    obj.add('s');
+	    obj.add("Sanjay");
+	    System.out.print(obj);
+	    
+	}
+}
 
+2. GET USER INPUT AND DISPLAY THE ARRAY ELEMENTS
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj = new ArrayList();
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    for(int i=0;i<n;i++){
+	        obj.add(sc.next());
+	    }
+	    System.out.print(obj);
+	}
+}
+
+3. USING GENERIC POINTERS TO GET SPECIFIC INTEGER INPUT
