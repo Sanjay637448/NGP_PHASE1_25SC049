@@ -173,3 +173,24 @@ public class Main
 	    System.out.println("Final Amount After Discount: Rs."+fin);
 	}
 }
+
+8. FIND THE MAXIMUM SUM OF SUBLIST
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<Integer> list = new ArrayList<>(
+            Arrays.asList(-2, 1, -3, 4, -1, 2, 1, -5, 4));
+
+        int maxSum = list.get(0);
+        int currentSum = list.get(0);
+        for (int i = 1; i < list.size(); i++) {
+            currentSum = Math.max(list.get(i),currentSum + list.get(i));
+            maxSum = Math.max(maxSum, currentSum);
+        }
+        System.out.println("Maximum Sublist Sum: " + maxSum);
+    }
+}
+
+----STACK----
+
+1. 
