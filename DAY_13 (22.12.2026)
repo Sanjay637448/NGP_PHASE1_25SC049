@@ -111,3 +111,63 @@ public class Main
 	    System.out.println(it);                                                    // java.util.LinkedHashMap$KeyIterator@7e9e5f8a
 	}
 }
+
+
+---- TREE SET ----
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int arr[] = new int[n];
+	    for(int i=0;i<n;i++)
+	    arr[i]=sc.nextInt();
+	    TreeSet obj = new TreeSet();
+	    for(int i:arr)
+	    obj.add(i);
+	    System.out.println(obj);
+	    obj.remove(10);
+	    obj.remove(50);
+	    obj.remove(5);
+	    System.out.println(obj);  
+	    System.out.println(obj.contains(40));
+	    System.out.println(obj.isEmpty());
+	    System.out.println(obj.size());
+	    obj.clear();
+	    TreeSet<Integer> ts2 = new TreeSet<>();
+	    int a = sc.nextInt();
+	    for(int i=0;i<a;i++)
+	    obj.add(sc.nextInt());
+	    ts2.add(60);
+	    ts2.add(50);
+	    ts2.add(45);
+	    obj.addAll(ts2);
+	    System.out.println(obj);
+	    obj.removeAll(ts2);
+	    System.out.println(obj);
+	    ts2.add(20);
+	    ts2.add(40);
+	    ts2.add(60);
+	    System.out.println(obj.retainAll(ts2));
+	    System.out.println(obj);
+	    obj.add(10);
+	    obj.add(26);
+	    obj.add(29);
+	    obj.add(45);
+	    obj.add(65);
+	    Iterator<Integer> it = obj.iterator();
+	    System.out.println(it);
+	    System.out.println(obj);
+	    System.out.println(obj.first());
+	    System.out.println(obj.last());
+	    System.out.println(obj.higher(20));
+	    System.out.println(obj.lower(20));
+	    System.out.println(obj.ceiling(50));
+	    System.out.println(obj.floor(50));
+	    System.out.println(obj.pollFirst());
+	    System.out.println(obj.pollLast());
+	    System.out.println(obj.descendingSet());
+	    System.out.println(obj.subSet(10, 50));
+	}
+}
