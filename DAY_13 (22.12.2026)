@@ -1,1 +1,32 @@
+----SET COLLECTIONS----
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    HashSet obj = new HashSet();    
+	    obj.add(10);
+	    obj.add(20);
+	    obj.add(80);
+	    obj.add(12);                            // Prints the elements based on key value of specific
+	    obj.add(12);
+	    System.out.println(obj);                // [80, 20, 10, 12]
+	    
+	    LinkedHashSet ob = new LinkedHashSet();
+	    ob.add(10);
+	    ob.add(20);
+	    ob.add(80);
+	    ob.add(12);                             // Prints based on what we give first and so on
+	    ob.add(12);
+	    System.out.println(ob);                // [10, 20, 80, 12]
+	    
+	    TreeSet ob1 = new TreeSet();
+	    ob1.add(10);
+	    ob1.add(20);
+	    ob1.add(80);
+	    ob1.add(12);                            // Prints based on sorted order
+	    ob1.add(12);
+	    System.out.println(ob1);                //[10, 12, 20, 80]
+	    
+	}
+}
 
