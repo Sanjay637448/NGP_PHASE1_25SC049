@@ -51,3 +51,35 @@ public class Main{
         System.out.println("\nFibonacci Series of "+n+" : "+a);
 	}
 }
+
+4. NUMBER OF STARS PRINTED
+import java.util.*;
+public class Main{
+    static void f(int n){
+        if(n==0)
+        return ;
+        f(n-1);
+        f(n-1);
+        System.out.print("*");
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();						// 3
+	    f(n);										// *******
+	}
+}
+
+5. 
+import java.util.*;
+public class Main{
+    static int f(int n){
+        if(n>100)
+        return n-10;
+        return f(f(n+11));
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();       				// 98
+	    System.out.println(f(n));   				// 91
+	}   
+}
