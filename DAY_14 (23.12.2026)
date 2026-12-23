@@ -83,3 +83,19 @@ public class Main{
 	    System.out.println(f(n));   				// 91
 	}   
 }
+
+6. PRODUCT OF DIGITS
+import java.util.*;
+public class Main{
+    static int pd(int n){
+        if(n==0)
+        return 1;
+        return pd(n/10)*(n%10);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter Number : ");
+	    int n = sc.nextInt();                                       // 5678 = 5*6*7*8
+	    System.out.println("Product Of Digits "+n+": "+pd(n));       // 1680
+	}
+}
