@@ -1,7 +1,7 @@
 ----LINKED LIST----
 
 1. add() : Used to add elements to the LinkedList.
-obj.add(10);
+obj.add(10); 
 obj.add(20);
 Output  : [10, 20]
 
