@@ -377,3 +377,362 @@ q.add(10);
 q.add(20);
 q.add(30);
 q.clear();
+
+
+---- PRIORITY QUEUE ----
+
+1. add() : Used to add an element to the PriorityQueue.
+obj.add(10);
+obj.add(20);
+obj.add(5);
+Output: [5, 20, 10]
+
+2. offer() : Used to insert an element into the PriorityQueue.
+obj.offer(15);
+obj.offer(3);
+Output: Elements are inserted according to priority.
+
+3. peek() : Returns the highest-priority element without removing it.
+obj.peek();
+Output: 3
+
+4. poll() : Returns and removes the highest-priority element.
+obj.poll();
+Output: 3 (removed)
+
+5. remove() : Removes the specified element from the PriorityQueue.
+obj.remove(10);
+Output: true (if element is found and removed)
+
+6. element() : Returns the highest-priority element without removing it.
+obj.element();
+Output: 5
+
+7. contains() : Checks whether an element is present in the PriorityQueue.
+obj.contains(20);
+Output: true
+
+8. size() : Returns the number of elements in the PriorityQueue.
+obj.size();
+Output: 3
+
+9. isEmpty() : Checks whether the PriorityQueue is empty.
+obj.isEmpty();
+Output: false
+
+10. clear() : Removes all elements from the PriorityQueue.
+obj.clear();
+Output: []
+
+11. toArray() : Converts the PriorityQueue into an array.
+obj.toArray();
+Output: [5, 10, 20] (example)
+
+12. iterator() : Returns an iterator to traverse the PriorityQueue.
+Iterator<Integer> it = obj.iterator();
+
+while(it.hasNext()) {
+    System.out.println(it.next());
+}
+Output: Elements are traversed (not necessarily in sorted order).
+
+13. comparator() : Returns the comparator used to order the elements.
+obj.comparator();
+Output: null (for natural ordering)
+
+14. removeAll() : Removes all elements that are also present in another collection.
+obj.removeAll(Arrays.asList(10, 20));
+Output: Remaining elements in the queue.
+
+15. retainAll() : Retains only the elements that are present in another collection.
+obj.retainAll(Arrays.asList(10, 20));
+Output: Only [10, 20] remain (if present).
+
+16. containsAll() : Checks whether all elements of another collection are present.
+obj.containsAll(Arrays.asList(10, 20));
+Output: true (if all elements are present)
+
+17. addAll() : Adds all elements from another collection.
+obj.addAll(Arrays.asList(30, 40, 50));
+Output: Elements are added to the PriorityQueue.
+
+---- DEQUE ----
+
+A Deque (Double Ended Queue) in Java is a linear data structure that allows insertion and deletion of elements from both ends (front and rear).
+Deque<Integer> obj = new ArrayDeque<>();
+
+1. add() : Used to add an element at the end of the Deque.
+obj.add(10);
+obj.add(20);
+Output: [10, 20]
+
+2. addFirst() : Adds an element at the beginning of the Deque.
+obj.addFirst(5);
+Output: [5, 10, 20]
+
+3. addLast() : Adds an element at the end of the Deque.
+obj.addLast(30);
+Output: [5, 10, 20, 30]
+
+4. offer() : Inserts an element at the end of the Deque.
+obj.offer(40);
+Output: [5, 10, 20, 30, 40]
+
+5. offerFirst() : Inserts an element at the beginning of the Deque.
+obj.offerFirst(2);
+Output: [2, 5, 10, 20, 30, 40]
+
+6. offerLast() : Inserts an element at the end of the Deque.
+obj.offerLast(50);
+Output: [2, 5, 10, 20, 30, 40, 50]
+
+7. getFirst() : Returns the first element without removing it.
+obj.getFirst();
+Output: 2
+
+8. getLast() : Returns the last element without removing it.
+obj.getLast();
+Output: 50
+
+9. peek() : Returns the first element without removing it.
+obj.peek();
+Output: 2
+
+10. peekFirst() : Returns the first element without removing it.
+obj.peekFirst();
+Output: 2
+
+11. peekLast() : Returns the last element without removing it.
+obj.peekLast();
+Output: 50
+
+12. remove() : Removes and returns the first element.
+obj.remove();
+Output: 2 (removed)
+
+13. removeFirst() : Removes the first element.
+obj.removeFirst();
+Output: 5 (removed)
+
+14. removeLast() : Removes the last element.
+obj.removeLast();
+Output: 50 (removed)
+
+15. poll() : Removes and returns the first element. Returns null if empty.
+obj.poll();
+Output: 10 (removed)
+
+16. pollFirst() : Removes and returns the first element.
+obj.pollFirst();
+Output: 20 (removed)
+
+17. pollLast() : Removes and returns the last element.
+obj.pollLast();
+Output: 40 (removed)
+
+18. push() : Pushes an element onto the front of the Deque (Stack operation).
+obj.push(100);
+Output: [100, ...]
+
+19. pop() : Removes and returns the first element (Stack operation).
+obj.pop();
+Output: 100 (removed)
+
+20. size() : Returns the number of elements in the Deque.
+obj.size();
+Output: 3 (example)
+
+21. isEmpty() : Checks whether the Deque is empty.
+obj.isEmpty();
+Output: false
+
+22. contains() : Checks whether an element is present.
+obj.contains(10);
+Output: true (if present)
+
+23. clear() : Removes all elements from the Deque.
+obj.clear();
+Output: []
+
+24. iterator() : Traverses elements from front to rear.
+Iterator<Integer> it = obj.iterator();
+while(it.hasNext()) {
+    System.out.println(it.next());
+}
+Output: Elements are printed from front to rear.
+
+25. descendingIterator() : Traverses elements from rear to front.
+Iterator<Integer> it = obj.descendingIterator();
+while(it.hasNext()) {
+    System.out.println(it.next());
+}
+Output: Elements are printed from rear to front.
+
+26. toArray() : Converts the Deque into an array.
+obj.toArray();
+Output: [10, 20, 30] (example)
+
+27. removeFirstOccurrence() : Removes the first occurrence of the specified element.
+obj.removeFirstOccurrence(10);
+Output: true (if removed)
+
+28. removeLastOccurrence() : Removes the last occurrence of the specified element.
+obj.removeLastOccurrence(10);
+Output: true (if removed)
+
+29. addAll() : Adds all elements from another collection.
+obj.addAll(Arrays.asList(60, 70, 80));
+Output: Elements are added to the Deque.
+
+30. containsAll() : Checks whether all elements of another collection are present.
+obj.containsAll(Arrays.asList(10, 20));
+Output: true (if all are present)
+
+31. removeAll() : Removes all elements that are present in another collection.
+obj.removeAll(Arrays.asList(10, 20));
+Output: Remaining elements in the Deque.
+
+32. retainAll() : Retains only elements that are present in another collection.
+obj.retainAll(Arrays.asList(10, 20));
+Output: Only [10, 20] remain (if present).
+
+
+---------- ARRAY DEQUE ---------
+
+ArrayDeque in Java is a resizable array implementation of the Deque interface. It allows insertion and deletion of elements from both the beginning and the end.
+ArrayDeque<Integer> obj = new ArrayDeque<>();
+
+1. add() : Used to add an element at the end of the ArrayDeque.
+obj.add(10);
+obj.add(20);
+Output: [10, 20]
+
+2. addFirst() : Adds an element at the beginning.
+obj.addFirst(5);
+Output: [5, 10, 20]
+
+3. addLast() : Adds an element at the end.
+obj.addLast(30);
+Output: [5, 10, 20, 30]
+
+4. offer() : Inserts an element at the end.
+obj.offer(40);
+Output: [5, 10, 20, 30, 40]
+
+5. offerFirst() : Inserts an element at the beginning.
+obj.offerFirst(2);
+Output: [2, 5, 10, 20, 30, 40]
+
+6. offerLast() : Inserts an element at the end.
+obj.offerLast(50);
+Output: [2, 5, 10, 20, 30, 40, 50]
+
+7. getFirst() : Returns the first element without removing it.
+obj.getFirst();
+Output: 2
+
+8. getLast() : Returns the last element without removing it.
+obj.getLast();
+Output: 50
+
+9. peek() : Returns the first element without removing it.
+obj.peek();
+Output: 2
+
+10. peekFirst() : Returns the first element without removing it.
+obj.peekFirst();
+Output: 2
+
+11. peekLast() : Returns the last element without removing it.
+obj.peekLast();
+Output: 50
+
+12. remove() : Removes and returns the first element.
+obj.remove();
+Output: 2 (removed)
+
+13. removeFirst() : Removes the first element.
+obj.removeFirst();
+Output: 5 (removed)
+
+14. removeLast() : Removes the last element.
+obj.removeLast();
+Output: 50 (removed)
+
+15. poll() : Removes and returns the first element. Returns null if empty.
+obj.poll();
+Output: 10 (removed)
+
+16. pollFirst() : Removes and returns the first element.
+obj.pollFirst();
+Output: 20 (removed)
+
+17. pollLast() : Removes and returns the last element.
+obj.pollLast();
+Output: 40 (removed)
+
+18. push() : Inserts an element at the beginning (Stack operation).
+obj.push(100);
+Output: [100, ...]
+
+19. pop() : Removes and returns the first element.
+obj.pop();
+Output: 100 (removed)
+
+20. size() : Returns the number of elements.
+obj.size();
+Output: 3 (example)
+
+21. isEmpty() : Checks whether the ArrayDeque is empty.
+obj.isEmpty();
+Output: false
+
+22. contains() : Checks whether an element is present.
+obj.contains(10);
+Output: true (if present)
+
+23. clear() : Removes all elements.
+obj.clear();
+Output: []
+
+24. iterator() : Traverses elements from beginning to end.
+Iterator<Integer> it = obj.iterator();
+while(it.hasNext()) {
+    System.out.println(it.next());
+}
+Output: Elements are printed from front to rear.
+
+25. descendingIterator() : Traverses elements from end to beginning.
+Iterator<Integer> it = obj.descendingIterator();
+while(it.hasNext()) {
+    System.out.println(it.next());
+}
+Output: Elements are printed from rear to front.
+
+26. toArray() : Converts ArrayDeque into an array.
+obj.toArray();
+Output: [10, 20, 30] (example)
+
+27. removeFirstOccurrence() : Removes the first occurrence of an element.
+obj.removeFirstOccurrence(10);
+Output: true (if removed)
+
+28. removeLastOccurrence() : Removes the last occurrence of an element.
+obj.removeLastOccurrence(10);
+Output: true (if removed)
+
+29. addAll() : Adds all elements from another collection.
+obj.addAll(Arrays.asList(60, 70, 80));
+Output: Elements are added to the ArrayDeque.
+
+30. containsAll() : Checks whether all elements of another collection are present.
+obj.containsAll(Arrays.asList(10, 20));
+Output: true (if all are present)
+
+31. removeAll() : Removes all elements that are present in another collection.
+obj.removeAll(Arrays.asList(10, 20));
+Output: Remaining elements in the ArrayDeque.
+
+32. retainAll() : Retains only elements present in another collection.
+obj.retainAll(Arrays.asList(10, 20));
+Output: Only [10, 20] remain (if present).
