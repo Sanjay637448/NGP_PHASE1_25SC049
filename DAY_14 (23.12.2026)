@@ -99,3 +99,22 @@ public class Main{
 	    System.out.println("Product Of Digits "+n+": "+pd(n));       // 1680
 	}
 }
+
+7. POWER OF A NUMBER
+import java.util.*;
+public class Main{
+    static int pow(int n,int m){
+        
+        if(m==0)
+        return 1;
+        return n*pow(n,m-1);
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.print("Enter the base number : ");			// 2
+		int n = sc.nextInt();
+		System.out.print("Enter the number of times : ");		// 3
+		int m = sc.nextInt();
+		System.out.println(pow(n,m));							// 8 (2*2*2=8)
+	}
+}
