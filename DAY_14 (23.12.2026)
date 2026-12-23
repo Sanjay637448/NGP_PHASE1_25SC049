@@ -118,3 +118,20 @@ public class Main{
 		System.out.println(pow(n,m));							// 8 (2*2*2=8)
 	}
 }
+
+8.
+import java.util.*;
+public class Main{
+    static int c(int n){
+        if(n<10)
+        return 1;
+        return 1+c(n/10);
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.print("Enter the number : ");
+		int a=0;
+		int n = sc.nextInt();
+		System.out.println(c(n));
+	}
+}
