@@ -1,5 +1,5 @@
 ARRAYLIST
-1. ADD ELEMENTS IN ARRAYLIST
+1. ADD ELEMENTS IN ARRAYLIST 
 import java.util.*;
 public class Main
 {
