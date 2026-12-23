@@ -171,55 +171,35 @@ System.out.println(v);
 Output:
 [30]
 
-8. size()
-Explanation: Returns the number of elements present in the Vector.
-Syntax:
-v.size();
+8. size() : Returns the number of elements present in the Vector.
+Syntax : v.size();
 Example:
 System.out.println(v.size());
-Output:
-2
+Output: 2
 
-9. capacity()
-Explanation: Returns the current capacity of the Vector (the number of elements it can hold without growing).
-Syntax:
-v.capacity();
-Example:
-System.out.println(v.capacity());
-Output:
-10
+9. capacity() : Returns the current capacity of the Vector (the number of elements it can hold without growing).
+Syntax : v.capacity();
+Example: System.out.println(v.capacity());
+Output : 10
 
-10. isEmpty()
-Explanation: Checks whether the Vector is empty or not.
-Syntax:
-v.isEmpty();
-Example:
-System.out.println(v.isEmpty());
-Output: 
-true
+10. isEmpty() : Checks whether the Vector is empty or not.
+Syntax : v.isEmpty();
+Example : System.out.println(v.isEmpty());
+Output : true
 
-11. contains()
-Explanation: Checks whether a particular element is present in the Vector.
-Syntax:
-v.contains(element);
-Example:
+11. contains() : Checks whether a particular element is present in the Vector.
+Syntax : v.contains(element);
+Example : 
 v.add(10);
 System.out.println(v.contains(10));
-Output:
-true
+Output : true
 
-12. firstElement()
-Explanation: Returns the first element of the Vector.
-Syntax:
-v.firstElement();
-Example:
-System.out.println(v.firstElement());
-Output:
-text
-10
+12. firstElement() : Returns the first element of the Vector.
+Syntax : v.firstElement();
+Example : System.out.println(v.firstElement());
+Output : 10
 
-13. lastElement()
-Explanation: Returns the last element of the Vector.
+13. lastElement() : Returns the last element of the Vector.
 Syntax:
 v.lastElement();
 Example:
@@ -227,46 +207,28 @@ System.out.println(v.lastElement());
 Output:
 30
 
-14. indexOf()
-Explanation: Returns the index of the first occurrence of an element.
-Syntax:
-v.indexOf(element);
-Example:
-System.out.println(v.indexOf(20));
-Output:
-1
+14. indexOf() : Returns the index of the first occurrence of an element.
+Syntax : v.indexOf(element);
+Example: System.out.println(v.indexOf(20));
+Output : 1
 
-15. clear()
-Explanation: Removes all elements from the Vector.
-Syntax:
-v.clear();
+15. clear() : Removes all elements from the Vector.
+Syntax : v.clear();
 Example:
 v.clear();
 System.out.println(v);
-Output:
-[]
+Output : []
 
-16. trimToSize()
-Explanation: Reduces the Vector's capacity to match its current size.
-Syntax:
-v.trimToSize();
-Example:
-v.trimToSize();
+16. trimToSize() : Reduces the Vector's capacity to match its current size.
+Syntax : v.trimToSize();
+Example : v.trimToSize();
 
-17. ensureCapacity()
-Explanation: Increases the capacity if necessary to ensure that the Vector can hold at least the specified number of elements.
-Syntax:
-v.ensureCapacity(number);
-Example:
-v.ensureCapacity(20);
+17. ensureCapacity() : Increases the capacity if necessary to ensure that the Vector can hold at least the specified number of elements.
+Syntax: v.ensureCapacity(number);
+Example: v.ensureCapacity(20);
 
-18. elementAt()
-Explanation: Returns the element at the specified index.
-Syntax:
-v.elementAt(index);
-Example:
-System.out.println(v.elementAt(0));
-Output:
-text
-10
+18. elementAt() : Returns the element at the specified index.
+Syntax : v.elementAt(index);
+Example: System.out.println(v.elementAt(0));
+Output : 10
 
