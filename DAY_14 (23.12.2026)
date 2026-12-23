@@ -1,0 +1,20 @@
+---- RECURSIVE FUNCTIONS ----
+
+1. SUM OF N NATURAL NUMBERS
+import java.util.*;
+public class Main{
+    static int sum(int n){
+        if(n==0)
+        return 0;
+        int res=sum(n-1);
+        return n+res;
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter Number: ");
+	    int n = sc.nextInt();
+	    System.out.println("Sum of Natural Numbers: "+sum(n));
+	}
+}
+
+2. 
