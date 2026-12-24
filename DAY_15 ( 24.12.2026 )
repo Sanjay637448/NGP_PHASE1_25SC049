@@ -40,3 +40,32 @@ public class Main{
 	    System.out.println("Maximum Array Element: "+x);
 	}
 }
+
+3. REVERSE THE ARRAY 
+import java.util.*;
+public class Main{
+    static int max(int a[],int s,int e){
+        if(s>=e)
+        return 1;
+        int temp = a[s];
+        a[s]=a[e];
+        a[e]=temp;
+        return max(a,s+1,e-1);
+        
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter number of elemnts: ");
+	    int n = sc.nextInt();
+	    int a[] = new int[n];
+	    for(int i=0;i<n;i++)
+	    a[i]=sc.nextInt();
+	    int s = 0;
+	    int e = n-1;
+	    int x = max(a,s,e);
+	    System.out.print("Reversed Array: ");
+	    for(int i=0;i<n;i++){
+	        System.out.print(a[i]+" ");
+	    }
+	}
+}
