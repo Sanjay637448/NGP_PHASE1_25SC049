@@ -68,3 +68,30 @@ public class Main{
 	    }
 	}
 }
+
+4. MAXIMUM CONSECTIVE ZEROS
+import java.util.*;
+public class Main{
+    static int mcz(int a[],int n,int m,int fm){
+        if(n==a.length)
+        return fm;
+        if(a[n]==0)
+        m++;
+        if(m>fm)
+        fm=m;
+        else
+        m=0;
+        return mcz(a,n+1,m,fm);
+        
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter number of elemnts: ");
+	    int n = sc.nextInt();
+	    int a[] = new int[n];
+	    for(int i=0;i<n;i++)
+	    a[i]=sc.nextInt();
+	    int res=mcz(a,0,0,0);
+	    System.out.print("Maximum Consecutive Zeros: "+res);
+	}
+}
