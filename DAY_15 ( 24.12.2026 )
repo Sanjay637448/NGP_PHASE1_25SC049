@@ -95,3 +95,27 @@ public class Main{
 	    System.out.print("Maximum Consecutive Zeros: "+res);
 	}
 }
+
+5. REVERSE THE STRING
+import java.util.*;
+public class Main{
+    static int rev(char a[],int s,int e){
+        if(s>=e)
+        return 1;
+        char temp = a[s];
+        a[s]=a[e];
+        a[e]=temp;
+        return rev(a,s+1,e-1);
+    }
+
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter the String: ");
+	    String ss = sc.next();
+	    char[] a = ss.toCharArray();
+	    int s=0;
+	    int e=a.length-1;
+	    rev(a,s,e);
+	    System.out.print("Reversed String: "+ new String(a));
+	}
+}
