@@ -153,7 +153,7 @@ public class Main{
 	}
 }
 
-4. FIND MAXIMUM NODE (ELEMENT)
+4. FIND MAXIMUM AND MINIMUM NODE (ELEMENT)
 import java.util.*;
 class Node{
     int data;
@@ -182,14 +182,17 @@ public class Main{
             return;
         }
         else{
-            int max=0;   // or int max = head.data;
+            int max=head.data,min=head.data;
             Node tail=head;
             while(tail!=null){
                 if(tail.data>max)
                 max=tail.data;
+                if(tail.data<min)
+                min=tail.data;
                 tail=tail.next;
             }
             System.out.println("Maximum Element : "+max);
+            System.out.println("Minimum Element : "+min);
         }
         
     }
