@@ -473,3 +473,61 @@ public class Main{
 	    m.display();
 	}
 }
+
+5. COUNT THE NUMBER OF TIMES A SPECIFIC NODE OCCURED IN LIST
+import java.util.*;
+class Node{
+    int data;
+    Node next,prev;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+public class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+    }
+    void display(int t){
+        int c=0;
+        if(head==null){
+            System.out.println("LinkedList is Empty!");
+            return;
+        }
+        else{
+            Node tail=head;
+            while(tail!=null){
+                if(t==tail.data){
+                    c++;
+                }
+                tail=tail.next;
+            }
+            System.out.println("Number of Times "+t+" Occurred in List is : "+c);
+        }
+    }
+
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter Number Of nodes: ");
+	    int n = sc.nextInt();
+	    Main m = new Main();
+	    for(int i=0;i<n;i++){
+	        int d = sc.nextInt();
+	        m.insert(d);
+	    }
+	    System.out.print("Target Element: ");
+	    int t = sc.nextInt();
+	    m.display(t);
+	}
+}
