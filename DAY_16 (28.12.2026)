@@ -182,7 +182,7 @@ public class Main{
             return;
         }
         else{
-            int max=0;
+            int max=0;   // or int max = head.data;
             Node tail=head;
             while(tail!=null){
                 if(tail.data>max)
