@@ -182,7 +182,8 @@ public class Main{
             return;
         }
         else{
-            int max=head.data,min=head.data;
+            int max=head.data;    // int max=Integer.MIN_VALUE;
+			int min=head.data;    // int min=Integer.MAX_VALUE;
             Node tail=head;
             while(tail!=null){
                 if(tail.data>max)
