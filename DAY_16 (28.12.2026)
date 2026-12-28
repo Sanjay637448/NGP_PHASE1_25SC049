@@ -1,4 +1,4 @@
------ LINKED LIST -----
+----- SINGLY LINKED LIST -----
 1.INSERTION AND DISPLAYING THE NODES OF THE LIST
 import java.util.*;
 class Node{
