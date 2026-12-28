@@ -209,3 +209,58 @@ public class Main{
 	    
 	}
 }
+
+5. CHECK ELEMENT IS PRESENT OR NOT IN THE LIST
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+public class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void SumofNodes(int a){
+        if(head==null){
+            System.out.println("LinkedList is Empty!");
+            return;
+        }
+        else{
+            Node tail=head;
+            while(tail!=null){
+                if(tail.data==a){
+                System.out.println("Element is present in the list.");
+                return;
+                }
+                tail=tail.next;
+            }
+            System.out.println("Element is not present in the list.");
+        }
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int d = sc.nextInt();
+	    Main m = new Main();
+	    while(d!=-1){
+	        m.insert(d);
+	        d=sc.nextInt();
+	    }
+	    System.out.print("Element to be Search: ");
+        int a = sc.nextInt();
+	    m.SumofNodes(a);
+	    
+	}
+}
