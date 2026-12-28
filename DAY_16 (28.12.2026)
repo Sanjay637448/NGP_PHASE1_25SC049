@@ -419,3 +419,57 @@ public class Main{
 	    m.display();
 	}
 }
+
+4. INSERT SPECIFIC NUMBER OF NODES AND DISPLAY THE NODES IN REVERSE ORDER
+import java.util.*;
+class Node{
+    int data;
+    Node next,prev;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+public class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+    }
+    void display(){
+        if(head==null){
+            System.out.println("LinkedList is Empty!");
+            return;
+        }
+        else{
+            Node tail=head;
+            while(tail.next!=null){
+                tail=tail.next;
+            }
+            while(tail!=head.prev){
+                System.out.print(tail.data+" ");
+                tail=tail.prev;
+            }
+        }
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter Number Of nodes: ");
+	    int n = sc.nextInt();
+	    Main m = new Main();
+	    for(int i=0;i<n;i++){
+	        int d = sc.nextInt();
+	        m.insert(d);
+	    }
+	    m.display();
+	}
+}
