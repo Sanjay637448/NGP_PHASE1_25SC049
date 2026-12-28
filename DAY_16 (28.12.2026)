@@ -84,7 +84,6 @@ public class Main{
             }
             System.out.println("Sum of Nodes is : "+sum);
         }
-        
     }
 	public static void main(String[] args) {
 	    Scanner sc = new Scanner(System.in);
@@ -94,7 +93,6 @@ public class Main{
 	        m.insert(d);
 	        d=sc.nextInt();
 	    }
-	    m.SumofNodes();
-	    
+	    m.SumofNodes();   
 	}
 }
