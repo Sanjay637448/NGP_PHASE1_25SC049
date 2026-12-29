@@ -1,0 +1,53 @@
+----- DOUBLY CIRCULAR LINKED LIST -----
+
+1. INSERTING AND DISPLAYING THE NODES OF DCLL:
+import java.util.*;
+class Node{
+    int data;
+    Node next,prev;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+public class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+            head.prev=n;
+            head.next=n;
+        }
+        else{
+            tail.next=n;
+            n.prev=tail;
+            n.next=head;
+            head.prev=n;
+            tail=n;
+        }
+    }
+    void display(){
+        if(head==null){
+            System.out.println("Empty"); return;
+            }
+        else{
+            Node tail=head;
+            do{
+                System.out.println(tail.data+" ");
+                tail=tail.next;
+            }while(head!=tail);
+        }
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int d = sc.nextInt();
+		Main v = new Main();
+		while(d!=-1){
+		    v.insert(d);
+		    d=sc.nextInt();
+		}
+		v.display();
+	}
+}
