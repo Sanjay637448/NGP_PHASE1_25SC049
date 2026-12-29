@@ -8,6 +8,7 @@ class Node{
     Node(int d){
         this.data=d;
         this.next=null;
+        this.prev=null;
     }
 }
 public class Main{
