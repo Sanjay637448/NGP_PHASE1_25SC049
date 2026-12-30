@@ -210,3 +210,77 @@ public class Main{
 		System.out.println("Invalid Braces!");
 	}
 }
+
+------ QUEUE -----
+
+1.  QUEUE IMPLEMENTATION USING ARRAY
+import java.util.*;
+class Queue{
+    int arr[];
+    int rear,front;
+    int n;
+    Queue(int size){
+        this.n=size;
+        arr=new int[n];
+        this.rear=-1;
+        this.front=0;
+    }
+    void enqueue(int a){
+        if(rear==n-1){
+        System.out.println("Queue is Full");
+        return;
+        }
+        arr[++rear]=a;
+    }
+    void dequeue(){
+        if(front>rear){
+            System.out.println("Queue is Empty!");
+            return;
+        }
+        System.out.println(arr[front++]);
+    }
+    void display(){
+        if(front>rear){
+        System.out.println("Queue is Empty!");
+        return;
+        }
+    for(int i=front;i<=rear;i++){
+        System.out.print(arr[i]+" ");
+    }
+    System.out.println();
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the size of the array: ");
+        int size = sc.nextInt();
+        Queue q = new Queue(size);
+        while(true){
+            System.out.println("1. Enqueue");
+            System.out.println("2. Dequeue");
+            System.out.println("3. Display");
+            System.out.println("4. Exit");
+            System.out.print("Enter the Choice: ");
+            int n = sc.nextInt();
+        switch(n){
+            case 1:
+                System.out.print("Enter the element to be insert: ");
+                int a = sc.nextInt();
+                q.enqueue(a);
+                break;
+            case 2:
+                q.dequeue();
+                break;
+            case 3:
+                q.display();
+                break;
+            case 4:
+                return;
+            default:
+                System.out.println("Invalid Choice!");
+                return;
+        }
+        }
+    }
+}
