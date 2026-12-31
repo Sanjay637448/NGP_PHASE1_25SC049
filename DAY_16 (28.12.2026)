@@ -265,6 +265,57 @@ public class Main{
 	}
 }
 
+6. GET USER INPUT AND DISPLAY FROM MIDDLE TO LAST ELEMENT
+import java.util.*;
+class Node {
+    int data;
+    Node next;
+    Node(int d) {
+        data = d;
+        next = null;
+    }
+}
+
+public class Main {
+    Node head, tail;
+    void insert(int d) {
+        Node n = new Node(d);
+        if (head == null) {
+            head = n;
+            tail = n;
+        } else {
+            tail.next = n;
+            tail = n;
+        }
+    }
+
+    void displayMiddleToLast(int n) {
+        Node temp = head;
+        int mid = (n / 2) + 1;
+        // Move temp to middle position
+        for (int i = 1; i < mid; i++) {
+            temp = temp.next;
+        }
+        // Print from middle to last
+        while (temp != null) {
+            System.out.print(temp.data + " ");
+            temp = temp.next;
+        }
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main m = new Main();
+        for (int i = 0; i < n; i++) {
+            int d = sc.nextInt();
+            m.insert(d);
+        }
+        m.displayMiddleToLast(n);
+        sc.close();
+    }
+}
+
 ----- DOUBLY LINKED LIST -----
 
 1. INSERTION AND DISPLAYING THE NODES OF THE LIST
