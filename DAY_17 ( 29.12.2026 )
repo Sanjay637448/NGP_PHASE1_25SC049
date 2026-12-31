@@ -287,4 +287,131 @@ public class Main{
 }
 
 4. INSERTION AT BEGINNING,END AND AT SPECIFIC POSITION FOR CIRCULAR SINGLY LINKED LIST (CSLL)
+import java.util.*;
+class Node {
+    int data;
+    Node next;
+    Node(int d) {
+        this.data = d;
+        this.next = null;
+    }
+}
+
+public class Main {
+    Node head, tail;
+
+    // Insert at end
+    void insert(int d) {
+        Node n = new Node(d);
+        if (head == null) {
+            head = n;
+            tail = n;
+            tail.next = head;
+        } else {
+            tail.next = n;
+            tail = n;
+            tail.next = head;
+        }
+    }
+
+    // Insert at beginning
+    void insertAtBeginning(int b) {
+        Node n = new Node(b);
+        if (head == null) {
+            head = n;
+            tail = n;
+            tail.next = head;
+        } else {
+            n.next = head;
+            head = n;
+            tail.next = head;
+        }
+    }
+
+    // Insert at end
+    void insertAtEnd(int e) {
+        Node n = new Node(e);
+        if (head == null) {
+            head = n;
+            tail = n;
+            tail.next = head;
+        } else {
+            tail.next = n;
+            tail = n;
+            tail.next = head;
+        }
+    }
+
+    // Insert at specific position
+    void insertAtPosition(int p, int d1) {
+        if (p < 1) {
+            System.out.println("Invalid Position");
+            return;
+        }
+        if (p == 1) {
+            insertAtBeginning(d1);
+            return;
+        }
+        Node temp = head;
+        for (int i = 1; i < p - 1 && temp != tail; i++) {
+            temp = temp.next;
+        }
+        if (temp == tail && p > 2) {
+            System.out.println("Invalid Position");
+            return;
+        }
+
+        Node n = new Node(d1);
+        n.next = temp.next;
+        temp.next = n;
+        if (temp == tail) {
+            tail = n;
+        }
+    }
+
+    // Display circular linked list
+    void display() {
+        if (head == null) {
+            System.out.println("LinkedList is Empty!");
+            return;
+        }
+        Node temp = head;
+        do {
+            System.out.print(temp.data + " ");
+            temp = temp.next;
+        } while (temp != head);
+        System.out.println();
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new Main();
+        while (d != -1) {
+            m.insert(d);
+            d = sc.nextInt();
+        }
+
+        System.out.print("Inserting Element at First: ");
+        int b = sc.nextInt();
+        m.insertAtBeginning(b);
+        m.display();
+
+        System.out.print("Inserting Element at Last: ");
+        int e = sc.nextInt();
+        m.insertAtEnd(e);
+        m.display();
+
+        System.out.print("Inserting Element at Specific Position: ");
+        int p = sc.nextInt();
+        System.out.print("Element: ");
+        int d1 = sc.nextInt();
+
+        m.insertAtPosition(p, d1);
+        m.display();
+
+        sc.close();
+    }
+}
+
 5. INSERTION AT BEGINNING,END AND AT SPECIFIC POSITION FOR CIRCULAR DOUBLY LINKED LIST (CDLL)
