@@ -431,3 +431,54 @@ class Main {
         }
     }
 }
+
+7. CHECK THE STRING IS PALINDROME OR NOT
+import java.util.*;
+class Stack{
+    int n;
+    char a[];
+    int top;
+    Stack(int size){
+        this.n=size;
+        a=new char[n];
+        this.top=-1;
+    }
+    void push(char ch){
+        if(top==n-1){
+        System.out.println("Stack Overflow");
+        return;
+        }
+        a[++top]=ch;
+    }
+    char pop(){
+        if(top==-1){
+            System.out.println("Stack Underflow!");
+            return 0;
+        }
+        return a[top--];
+        
+    }
+}
+public class Main{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.print("Enter the String: ");
+		String st = sc.nextLine();
+		int size = st.length();
+		Stack s = new Stack(size);
+		for(int i=0;i<size;i++)
+		    s.push(st.charAt(i));
+		System.out.print("Reversed String:");
+		String rev="";
+		while(s.top!=-1){
+		    char c = s.pop();
+		    rev+=c;
+		    System.out.print(c);
+		}
+		System.out.println();
+		if(rev.equals(st))
+		System.out.println("The given String is a Palindrome");
+		else
+		System.out.println("The given String is Not a Palindrome");
+	}
+}
